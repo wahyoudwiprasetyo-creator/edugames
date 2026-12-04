@@ -1,0 +1,6 @@
+{
+  "name": "EduQuest Adventure",
+  "description": "Game edukasi platformer 2D Informatika (Berpikir Komputasional) untuk siswa SMP kelas 7-9: Petualangan Menjelajahi Dunia Logika.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
